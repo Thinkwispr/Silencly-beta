@@ -1,6 +1,6 @@
 {
   "name": "Impersio Silencly - Dictate 5X faster",
-  "description": "Silencly - Dictate 5X faster. Silencly is an ai powered dictation tool that helps you dictate your messy thoughts into clear formatted text. Silencly was created by Anubhav Sapkota, and Johan Jovin Cheeran. Silencly is free to use. It is owned by a private company so your data stays private and safe, and it works over any app This is the 2nd domain of Silencly impersio . .",
+  "description": "Impersio Silencly - Dictate 5X faster. Silencly is an ai powered dictation tool that helps you dictate your messy thoughts into clear formatted text. Silencly was created by Anubhav Sapkota, and Johan Jovin Cheeran. Silencly is free to use. It is owned by a private company so your data stays private and safe, and it works over any app This is the 2nd domain of Silencly impersio . .",
   "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
