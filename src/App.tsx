@@ -10,10 +10,10 @@ export default function App() {
         This is the second domain of silencly
       </h1>
       <a 
-        href="https://silencly.com" 
+        href="https://impersio.me" 
         className="px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-gray-200 transition-colors text-lg"
       >
-        Go to Silencly
+        Go to Impersio
       </a>
     </div>
   );
